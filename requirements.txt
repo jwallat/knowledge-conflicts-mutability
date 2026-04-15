@@ -1,0 +1,10 @@
+datasets
+evaluate
+accelerate
+scikit-learn
+nltk
+jupyter
+wandb
+transformers
+bitsandbytes
+kernels

@@ -1,0 +1,17 @@
+# *.csv
+*.out
+*.error
+*.log
+*.png
+/outputs/
+/predictions
+/predictions_old
+/wandb
+/stratification_eval
+/scripts/*.csv
+*__pycache__
+/tables
+*.sub
+generate_latex_table.ipynb
+/paper/*
+outputs_old/
